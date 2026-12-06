@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Northern Way Lawn Care and Design LLC creates inviting landscape transformations, flower beds, garden focal points, flagstone paths, small solar-powered water features and lawn care in Marion County, Florida.">
+  <meta name="theme-color" content="#173b31">
+  <title>The Northern Way Lawn Care and Design LLC | Landscape Transformations & Garden Retreats</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#173b31;--deep:#102c25;--sage:#dfe9df;--cream:#f7f5ef;--sand:#e9e1d2;--gold:#c49b61;--ink:#1f2b26;--muted:#66736c;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--deep);color:#e9eee8;font-size:.86rem;padding:9px 0;text-align:center;letter-spacing:.04em}
+    header{background:rgba(247,245,239,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid #e5e1d7;backdrop-filter:blur(12px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}.mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--forest);font-family:Georgia,serif;font-size:24px}
+    .brand strong{display:block;font-family:"Playfair Display",serif;font-size:1.2rem;line-height:1.1;color:var(--forest)}.brand small{display:block;font-size:.65rem;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+    nav{display:flex;gap:25px;align-items:center}nav a{text-decoration:none;font-size:.9rem;color:#425148}nav a:hover{color:var(--gold)}
+    .btn{display:inline-block;background:var(--forest);color:white;text-decoration:none;padding:13px 21px;border-radius:3px;font-weight:600;font-size:.9rem;transition:.2s}.btn:hover{background:var(--deep);transform:translateY(-1px)}.btn.light{background:transparent;border:1px solid rgba(255,255,255,.7)}
+    .hero{min-height:590px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(13,37,30,.91),rgba(13,37,30,.58) 55%,rgba(13,37,30,.15)),url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero-inner{padding:95px 0;max-width:720px}.eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.22em;color:#d9c29b;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.8rem,6vw,5.2rem);margin:18px 0 20px}h1 span{color:#e0c79f}.hero p{font-size:1.12rem;max-width:580px;color:#edf1eb;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    section{padding:88px 0}.intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.intro h2,.section-head h2{font-size:clamp(2.1rem,4vw,3.3rem);color:var(--forest);margin:12px 0 18px}.intro p{color:var(--muted)}.intro-art{min-height:370px;border-radius:4px;background:linear-gradient(0deg,rgba(16,44,37,.22),rgba(16,44,37,.02)),url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative}.intro-art:after{content:"Thoughtful details. Natural beauty.";position:absolute;bottom:20px;left:20px;background:var(--cream);padding:12px 16px;color:var(--forest);font-family:"Playfair Display",serif;font-size:1.05rem}
+    .services{background:#eef1e9}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid #e6e7df}.card-img{height:205px;background-size:cover;background-position:center}.card-body{padding:23px}.card h3{font-size:1.45rem;color:var(--forest);margin:0 0 9px}.card p{color:var(--muted);font-size:.94rem;margin:0}
+    .card:nth-child(1) .card-img{background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=900&q=80')}
+    .card:nth-child(2) .card-img{background-image:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80')}
+    .card:nth-child(3) .card-img{background-image:url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80')}
+    .approach{background:var(--forest);color:white}.approach .section-head h2{color:white}.approach .section-head p{color:#d1ddd4}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.step{border-top:1px solid rgba(255,255,255,.35);padding-top:20px}.num{color:#d9bd91;font-family:"Playfair Display",serif;font-size:2rem}.step h3{font-size:1.35rem;margin:7px 0}.step p{color:#d1ddd4;font-size:.94rem}
+    .scope{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.scope h2{font-size:2.6rem;color:var(--forest)}.scope ul{padding-left:20px;color:var(--muted)}.scope li{margin:8px 0}.note{background:var(--sage);padding:28px;border-left:3px solid var(--gold);color:#344b40}
+    .contact{background:var(--sand)}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}.contact h2{font-size:2.8rem;color:var(--forest);margin:10px 0}.contact p{color:#5f6b62}.contact-card{background:var(--cream);padding:30px}.contact-card label{display:block;font-size:.84rem;font-weight:600;margin:13px 0 6px}.contact-card input,.contact-card textarea,.contact-card select{width:100%;padding:12px;border:1px solid #d8d8ce;background:white;font:inherit;border-radius:2px}.contact-card textarea{min-height:110px;resize:vertical}.contact-card button{border:0;cursor:pointer;margin-top:18px;width:100%;font:inherit}
+    footer{background:var(--deep);color:#dce5dd;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot strong{font-family:"Playfair Display",serif;font-size:1.2rem}.foot small{color:#b9c8bd}.foot a{color:#e0c79f}
+    @media(max-width:800px){nav{gap:12px}nav a:not(.btn){display:none}.intro,.scope,.contact-grid{grid-template-columns:1fr;gap:30px}.cards,.steps{grid-template-columns:1fr 1fr}.hero{min-height:560px}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.nav{min-height:72px}.brand strong{font-size:1rem}.brand small{font-size:.56rem}.nav .btn{padding:10px 12px;font-size:.78rem}.hero-inner{padding:75px 0}.cards,.steps{grid-template-columns:1fr}section{padding:65px 0}.intro-art{min-height:280px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Landscape transformations · Garden retreats · Lawn care · Serving Marion County, Florida</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="The Northern Way home"><span class="mark">N</span><span><strong>The Northern Way</strong><small>Lawn Care and Design LLC</small></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Our specialties</a><a href="#approach">Our approach</a><a href="#about">About</a>
+        <a class="btn" href="#contact">Request a landscape consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap"><div class="hero-inner">
+        <div class="eyebrow">Landscape transformations · Flower beds · Garden retreats</div>
+        <h1>Bring a little more <span>nature</span> home.</h1>
+        <p>We transform ordinary yards into welcoming outdoor retreats with refreshed flower beds, thoughtful focal points, inviting hardscape details and small solar-powered water features. Weekly lawn care is available as a secondary service.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Start your project</a><a class="btn light" href="#services">Explore our specialties</a></div>
+      </div></div>
+    </section>
+
+    <section id="about">
+      <div class="wrap intro">
+        <div><div class="eyebrow">A more inviting way to enjoy your yard</div>
+          <h2>Create your own private outdoor oasis.</h2>
+          <p>The Northern Way Lawn Care and Design LLC focuses on landscape transformations: refreshed flower beds, colorful plantings, decorative mulch, small water features and inviting focal points that make a yard feel like your own private oasis.</p>
+          <p>From a simple garden refresh to a flagstone path, a quiet bench or a small solar-powered fountain, we help bring warmth, character and a welcoming place to relax to your outdoor space.</p>
+          <a class="btn" href="#contact">Tell us what you're imagining</a>
+        </div>
+        <div class="intro-art" role="img" aria-label="Green garden inspiration"></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Outdoor spaces made inviting</div><h2>Thoughtful upgrades. Personal outdoor retreats.</h2><p>We focus on manageable landscape improvements that create a noticeable difference and can be tailored to your space and budget.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-img" role="img" aria-label="Garden fountain inspiration"></div><div class="card-body"><h3>Flower bed transformations</h3><p>Refresh tired beds with attractive plant selections, clean edging, mulch, decorative stone and a coordinated look.</p></div></article>
+          <article class="card"><div class="card-img" role="img" aria-label="Bubbling urn and garden inspiration"></div><div class="card-body"><h3>Small solar water features</h3><p>Solar-powered fountains, bubbling bowls and compact water features that bring gentle movement and sound to a garden.</p></div></article>
+          <article class="card"><div class="card-img" role="img" aria-label="Natural garden landscape inspiration"></div><div class="card-body"><h3>Garden focal points</h3><p>Create a special destination in the yard with a feature tree, decorative stone, a small fountain or a beautiful planting arrangement.</p></div></article>
+          <article class="card"><div class="card-img" role="img" aria-label="Garden plants and accents"></div><div class="card-body"><h3>Inviting hardscape details</h3><p>Flagstone stepping paths, a little garden bench and carefully placed stone can turn an unused corner into a peaceful retreat.</p></div></article>
+          <article class="card"><div class="card-img" role="img" aria-label="Outdoor garden greenery"></div><div class="card-body"><h3>Landscape refreshes</h3><p>Mulch, edging, accent plants and finishing touches that bring the whole outdoor space together.</p></div></article>
+          <article class="card"><div class="card-img" role="img" aria-label="Landscape design inspiration"></div><div class="card-body"><h3>Weekly lawn care</h3><p>Routine mowing and basic lawn maintenance are available as a secondary service to help keep your property looking neat.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">A straightforward process</div><h2>From your idea to your favorite place to unwind.</h2><p>We keep the process personal, practical and clear from the beginning.</p></div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Share your space</h3><p>Tell us what you have in mind, your approximate budget and where you'd like the feature to go. Photos are helpful.</p></div>
+          <div class="step"><div class="num">02</div><h3>Plan the details</h3><p>We discuss the look you want, the space, materials, plants, hardscape details and whether a solar-powered feature is suitable.</p></div>
+          <div class="step"><div class="num">03</div><h3>Create your focal point</h3><p>Once the plan and estimate are approved, we schedule the agreed work and bring the design together.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap scope">
+        <div><div class="eyebrow">Thoughtful design. Professional execution.</div><h2>A comfortable retreat, thoughtfully planned.</h2><p>Our team creates welcoming outdoor spaces through flower bed transformations, garden focal points, decorative hardscape accents, flagstone paths and solar-powered water features. Every project is planned around the property, the design and the work required to bring the customer’s vision to life.</p></div>
+        <div class="note"><strong>Solar-powered water features</strong><p>We focus on self-contained, solar-powered options that are suitable for the location and available sunlight. Solar performance varies with sun exposure and weather. Project details are discussed in advance so the finished feature fits the space and the customer's expectations.</p></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">Let's talk about your outdoor space</div><h2>Ready to create your outdoor retreat?</h2><p>Tell us about the outdoor space you'd love to improve—whether it's a flower bed, a garden focal point, a flagstone path, a small solar water feature or routine lawn care.</p><p><strong>Business phone</strong><br><a href="tel:+13523252832">(352) 325-2832</a></p><p><strong>Email</strong><br><a href="mailto:thenorthernway@gmail.com">thenorthernway@gmail.com</a></p><p><strong>Service area</strong><br>Marion County, Florida</p></div>
+        <form class="contact-card" action="mailto:thenorthernway@gmail.com" method="post" enctype="text/plain">
+          <h3 style="font-size:1.6rem;color:var(--forest);margin:0">Request a landscape consultation</h3>
+          <label for="name">Your name</label><input id="name" name="Name" required placeholder="Name">
+          <label for="email">Email address</label><input id="email" name="Email" type="email" required placeholder="you@example.com">
+          <label for="project">What are you interested in?</label>
+          <select id="project" name="Project type"><option>Flower bed makeover</option><option>Small solar-powered water feature</option><option>Flagstone path or garden hardscape</option><option>Bench or relaxing garden focal point</option><option>Landscape transformation / private oasis</option><option>Weekly lawn mowing and maintenance</option><option>Not sure yet — I'd like ideas</option></select>
+          <label for="message">Tell us a little about your project</label><textarea id="message" name="Project details" placeholder="Describe your space, ideas, budget range or timing..."></textarea>
+          <button class="btn" type="submit">Send consultation request</button>
+          <p style="font-size:.78rem;margin-bottom:0">This opens your email app to send the request. A dedicated web form can be added when hosting is set up.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><div><strong>The Northern Way Lawn Care and Design LLC</strong><br><small>Landscape transformations · Flower beds · Hardscape details · Solar water features · Lawn care</small></div><div><small>Marion County, Florida · <a href="tel:+13523252832">(352) 325-2832</a> · <a href="mailto:thenorthernway@gmail.com">thenorthernway@gmail.com</a><br>© <span id="year"></span> Northern Way. All rights reserved.</small></div></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
